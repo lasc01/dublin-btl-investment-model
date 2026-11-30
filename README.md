@@ -116,4 +116,4 @@ Financial modelling (levered DCF, IRR/NPV, amortization), tax modelling (Irish C
 This is an analytical portfolio project, not financial or tax advice. Market data reflects sources available as of November 2026; tax rules are simplified for an individual Irish-resident landlord.
 
 ---
-**Author:** Olamide Abioro, Data Analyst · Data Analytics (Distinction), National College of Ireland · Dublin
+**Author:** Olamide Abioro, Data Analyst · MSc Data Analytics (First Class), National College of Ireland · Dublin
